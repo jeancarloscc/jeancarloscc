@@ -91,8 +91,8 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-bay-two-54.vercel.app/api?username=jeancarloscc&hide_title=false&hide_rank=false&show_icons=true&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&show=reviews&disable_animations=false&locale=pt-br&hide_border=false&bg_color=0F2F38&title_color=8FC3CE&icon_color=8FC3CE&text_color=E6E1D6&ring_color=8FC3CE&border_color=2A5D69">
-    <img src="https://github-readme-stats-bay-two-54.vercel.app/api?username=jeancarloscc&hide_title=false&hide_rank=false&show_icons=true&count_private=true&role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&show=reviews&disable_animations=false&locale=pt-br&hide_border=false&bg_color=F5F1E8&title_color=0F4C5C&icon_color=0F4C5C&text_color=2E2E2E&ring_color=0F4C5C&border_color=E2DACB" height="165" alt="Estatísticas do GitHub" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-bay-two-54.vercel.app/api?username=jeancarloscc&hide_title=false&hide_rank=false&show_icons=true&count_private=true&role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR&show=reviews&disable_animations=false&locale=pt-br&hide_border=false&bg_color=0F2F38&title_color=8FC3CE&icon_color=8FC3CE&text_color=E6E1D6&ring_color=8FC3CE&border_color=2A5D69">
+    <img src="https://github-readme-stats-bay-two-54.vercel.app/api?username=jeancarloscc&hide_title=false&hide_rank=false&show_icons=true&count_private=true&role=OWNER%2CORGANIZATION_MEMBER%2CCOLLABORATOR&show=reviews&disable_animations=false&locale=pt-br&hide_border=false&bg_color=F5F1E8&title_color=0F4C5C&icon_color=0F4C5C&text_color=2E2E2E&ring_color=0F4C5C&border_color=E2DACB" height="165" alt="Estatísticas do GitHub" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats-bay-two-54.vercel.app/api/top-langs?username=jeancarloscc&locale=pt-br&hide_title=false&layout=compact&card_width=350&langs_count=6&hide_border=false&hide=jupyter%20notebook&bg_color=0F2F38&title_color=8FC3CE&text_color=E6E1D6&border_color=2A5D69">
